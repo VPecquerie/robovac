@@ -21,8 +21,8 @@ from setuptools import setup, find_packages
 setup(
     name="robovac",
     version="1.0",
-    author="Dan Wevv",
-    url="http://github.com/damacus/robovac",
+    author="Vincent PECQUERIE",
+    url="http://github.com/VPecquerie/robovac",
     packages=find_packages(),
     scripts=[],
     description="Python API for controlling Eufy RoboVac vacuum cleaners",
